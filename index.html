@@ -6,7 +6,7 @@
     <title>RM PARTIU VIAGENS | Sua viagem cuidada de verdade</title>
     <meta
       name="description"
-      content="Atendimento humano antes, durante e depois. A RM PARTIU VIAGENS planeja e acompanha sua viagem em cada etapa."
+      content="Passagens aéreas baratas, pacotes de viagem e uma agência de viagens perto de você. A RM PARTIU VIAGENS planeja e acompanha sua viagem antes, durante e depois."
     />
     <link rel="canonical" href="https://rmpartiuviagens.vercel.app/" />
     <meta
@@ -321,6 +321,24 @@
         font-size: 18px;
         line-height: 1.7;
         max-width: 650px;
+      }
+      .map-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 5vw;
+        align-items: start;
+      }
+      .map-frame iframe {
+        width: 100%;
+        height: 420px;
+        border: 0;
+        border-radius: 18px;
+        display: block;
+      }
+      .map-frame .map-link {
+        display: inline-block;
+        margin-top: 14px;
+        font-size: 15px;
       }
       .destinations-stage {
         min-height: 700px;
@@ -652,6 +670,7 @@
         }
         .split,
         .faq-grid,
+        .map-grid,
         .destinations-stage {
           grid-template-columns: 1fr;
           min-height: auto;
@@ -1564,6 +1583,48 @@
               serviços podem ser contratados separadamente.
             </p>
           </details>
+        </div>
+      </div>
+    </section>
+    <section class="section" id="contato">
+      <div class="map-grid">
+        <div>
+          <span class="eyebrow">Contato e localização</span>
+          <h2>Passagens aéreas baratas com uma agência de viagens perto de você.</h2>
+          <p>
+            Procurando passagens aéreas baratas, pacotes de viagem ou uma
+            viagem barata pelo Brasil? A RM PARTIU VIAGENS é uma agência de
+            viagens que atende online e acompanha você antes, durante e
+            depois da viagem — com passagens, hospedagem, ingressos, carro e
+            seguro, tudo com atendimento humano.
+          </p>
+          <p>
+            Chama no WhatsApp e conta pra gente para onde você quer ir. A
+            cotação não tem compromisso.
+          </p>
+          <a
+            class="btn"
+            href="https://wa.me/5511987569836?text=Ol%C3%A1!%20Quero%20uma%20cota%C3%A7%C3%A3o%20de%20passagens%20a%C3%A9reas%20baratas."
+            target="_blank"
+            rel="noopener"
+            >Pedir cotação no WhatsApp</a
+          >
+        </div>
+        <div class="map-frame">
+          <iframe
+            title="Mapa — RM PARTIU VIAGENS no Google Maps"
+            src="https://maps.google.com/maps?cid=2069885632159063120&amp;output=embed"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            allowfullscreen
+          ></iframe>
+          <a
+            class="map-link"
+            href="https://www.google.com/maps?cid=2069885632159063120&amp;hl=pt-BR"
+            target="_blank"
+            rel="noopener"
+            >Ver a RM PARTIU VIAGENS no Google Maps</a
+          >
         </div>
       </div>
     </section>
