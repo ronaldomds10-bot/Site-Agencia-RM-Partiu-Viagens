@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://rmpartiuviagens.vercel.app/sitemap.xml
